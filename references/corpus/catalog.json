@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-12-01",
   "target": 1000,
   "records": [
     {
@@ -3931,6 +3931,55 @@
         ],
         "pending": [],
         "read_scope": "全部5件附件已归档；科学SI局部核读，源数据和计算结构未分析。"
+      }
+    },
+    {
+      "id": "B67",
+      "doi": "10.1038/s41560-026-02172-w",
+      "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
+      "journal": "Nature Energy",
+      "first_online": "2026-11-23",
+      "added_on": "2026-12-01",
+      "article_type": "original_research",
+      "article_url": "https://www.nature.com/articles/s41560-026-02172-w",
+      "pdf_url": "https://www.nature.com/articles/s41560-026-02172-w.pdf",
+      "relative_pdf_path": "10.1038_s41560-026-02172-w/fulltext/article.pdf",
+      "sha256": "d69856d79be4e8ef3e308b61077b3d953d3ac0a5485b0d36fb185290f5a0a615",
+      "pages": 11,
+      "bytes": 2929437,
+      "topic": "轮廓化固态界面的脉冲剥离与工况派生验证",
+      "methods": [
+        "three-electrode stripping",
+        "pulse discharge",
+        "WLTP-derived protocol",
+        "XCT",
+        "continuum modelling"
+      ],
+      "read_scope": "正文PDF物理pp.6–9全文文字和图注；出版页引言与几何优化段；SI pp.13、17、20文字与图注。未逐图目视、未通读全文，未复算源数据或模型。",
+      "structure_survey": false,
+      "metadata_verified": true,
+      "pdf_verified": true,
+      "relevant_body_read": true,
+      "card": "references/corpus/b67.md",
+      "source_note": "2026-12-01出版页及Crossref核对首次在线2026-11-23；出版页标示Version of record，PDF出版日期仍为占位符，记录此排版差异。Crossref update-to为空、relation列预印本；已查看出版页未见更正公告，不保证未来无更新。",
+      "reading_provenance": "局部论证链和方法核读，不声明完整篇级审查。",
+      "si": {
+        "status": "downloaded",
+        "files": [
+          {
+            "path": "10.1038_s41560-026-02172-w/si/41560_2026_2172_MOESM1_ESM.pdf",
+            "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-026-02172-w/MediaObjects/41560_2026_2172_MOESM1_ESM.pdf",
+            "bytes": 2317012,
+            "sha256": "0f61cbb8051816524181de0d4e56f2f9c96e0fb7dcccf2a6d7a937a3e6f94408",
+            "format": "pdf",
+            "pages": 23,
+            "role": "supplementary_information",
+            "status": "verified_download",
+            "read_scope": "物理p13表2解释文字、p17 Figs.14–15图注、p20 Note2；未读取表内数值或目视曲线。"
+          }
+        ],
+        "pending": [],
+        "read_scope": "出版页Supplementary information所列一件PDF已归档；原始车辆数据未下载或重算。"
       }
     }
   ]
